@@ -7,7 +7,7 @@ export const portfolio = {
   graduation: "B.Tech CSE (AI)",
   email: "himanshu9294hp@gmail.com",
   profileImage: "", // Add /images/profile.jpg when you add your photo.
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/Himanshu%20Prajapati%20Resume.pdf",
 
   intro:
     "I build full-stack applications and AI-powered solutions, with a growing focus on intelligent agents, practical machine learning, and thoughtful user experiences.",
